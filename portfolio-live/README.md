@@ -3,7 +3,7 @@
 A responsive, minimal personal portfolio website.
 
 ## Live website
-https://mehedi-personal-portfolio-mehedi-only.vercel.app
+https://mdemammehedi.vercel.app
 
 ## Contents
 - About and professional summary
@@ -18,7 +18,7 @@ This is a static HTML/CSS/JavaScript website. Open `index.html` in a browser or 
 
 ## Profile image
 The page currently loads the original profile image from the live portfolio deployment:
-`https://mehedi-personal-portfolio-mehedi-only.vercel.app/profile.jpg`
+`https://mdemammehedi.vercel.app/profile.jpg`
 
 ## Contact form
 The form delivers submissions to the university email configured in the HTML. The first-time FormSubmit activation must be completed by the recipient.
